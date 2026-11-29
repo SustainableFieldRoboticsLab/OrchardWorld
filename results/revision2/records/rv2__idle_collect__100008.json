@@ -1,0 +1,165 @@
+{
+ "spec": {
+  "seed": 100008,
+  "split": "train",
+  "num_envs": 16,
+  "foliage": 1.4,
+  "apples": 35,
+  "light_dir": [
+   0.2553474824528728,
+   -0.6621785449211666,
+   -0.7044978622047525
+  ],
+  "light_el": 44.78899136398315,
+  "shadows": false,
+  "frames": 3600,
+  "device": "cuda",
+  "max_decisions": 4
+ },
+ "status": "ok",
+ "build_s": 40.47,
+ "wall_s": 269.53,
+ "sim_frames": 3600,
+ "sim_s": 60.0,
+ "fps": 13.35668777380308,
+ "env_steps": 57600,
+ "n_records": 0,
+ "per_env": [
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  },
+  {
+   "targets": 0,
+   "decisions": 0,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 0
+  }
+ ],
+ "bodies": 7520,
+ "envs": 16,
+ "ms_per_frame": {
+  "physics": 64.92,
+  "camera": 9.94,
+  "probe": 0.0,
+  "control": 0.0
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "spec": {
+  "seed": 900006,
+  "num_envs": 16,
+  "foliage": 0.8,
+  "apples": 35,
+  "light_dir": [
+   0.37340039786205187,
+   -0.20142229898445588,
+   -0.9055391765949599
+  ],
+  "light_el": 64.89599925683954,
+  "shadows": false,
+  "frames": 3600,
+  "device": "cuda",
+  "max_decisions": 4
+ },
+ "status": "ok",
+ "build_s": 23.32,
+ "wall_s": 872.6,
+ "sim_frames": 3600,
+ "sim_s": 60.0,
+ "fps": 4.1255966345283035,
+ "env_steps": 57600,
+ "n_records": 84,
+ "per_env": [
+  {
+   "targets": 3,
+   "decisions": 6,
+   "approach_fail": 0,
+   "phantom": 3,
+   "branches_broken": 3,
+   "apples_detached": 3
+  },
+  {
+   "targets": 4,
+   "decisions": 8,
+   "approach_fail": 0,
+   "phantom": 2,
+   "branches_broken": 3,
+   "apples_detached": 7
+  },
+  {
+   "targets": 3,
+   "decisions": 7,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 0,
+   "apples_detached": 2
+  },
+  {
+   "targets": 8,
+   "decisions": 8,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 6,
+   "apples_detached": 7
+  },
+  {
+   "targets": 5,
+   "decisions": 7,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 3,
+   "apples_detached": 5
+  },
+  {
+   "targets": 4,
+   "decisions": 7,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 4,
+   "apples_detached": 7
+  },
+  {
+   "targets": 1,
+   "decisions": 1,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 0,
+   "apples_detached": 1
+  },
+  {
+   "targets": 3,
+   "decisions": 6,
+   "approach_fail": 0,
+   "phantom": 2,
+   "branches_broken": 3,
+   "apples_detached": 2
+  },
+  {
+   "targets": 5,
+   "decisions": 8,
+   "approach_fail": 0,
+   "phantom": 2,
+   "branches_broken": 4,
+   "apples_detached": 6
+  },
+  {
+   "targets": 5,
+   "decisions": 6,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 4,
+   "apples_detached": 9
+  },
+  {
+   "targets": 3,
+   "decisions": 4,
+   "approach_fail": 0,
+   "phantom": 0,
+   "branches_broken": 0,
+   "apples_detached": 2
+  },
+  {
+   "targets": 4,
+   "decisions": 4,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 2,
+   "apples_detached": 6
+  },
+  {
+   "targets": 1,
+   "decisions": 1,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 2,
+   "apples_detached": 1
+  },
+  {
+   "targets": 3,
+   "decisions": 3,
+   "approach_fail": 0,
+   "phantom": 2,
+   "branches_broken": 4,
+   "apples_detached": 7
+  },
+  {
+   "targets": 2,
+   "decisions": 2,
+   "approach_fail": 0,
+   "phantom": 3,
+   "branches_broken": 2,
+   "apples_detached": 2
+  },
+  {
+   "targets": 6,
+   "decisions": 10,
+   "approach_fail": 0,
+   "phantom": 1,
+   "branches_broken": 2,
+   "apples_detached": 5
+  }
+ ],
+ "bodies": 6208,
+ "envs": 16,
+ "ms_per_frame": {
+  "physics": 162.33,
+  "camera": 11.36,
+  "probe": 49.5,
+  "control": 19.19
+ },
+ "policy_latency_ms": 62.57437355816364,
+ "theta_used": -0.45879998803138733,
+ "controller": "wm_cal_sweep"
+}

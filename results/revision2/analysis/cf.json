@@ -1,0 +1,599 @@
+{
+ "partitions": {
+  "train": [
+   2973,
+   176
+  ],
+  "val": [
+   353,
+   22
+  ],
+  "test": [
+   371,
+   23
+  ]
+ },
+ "default": {
+  "meta": {
+   "ties": 3,
+   "oracle_skip": 0.555256064690027,
+   "oracle_skip_all": 0.5696510684338653,
+   "n_test": 371
+  },
+  "diffs": {
+   "World model (calibrated) - Detect-and-pick": {
+    "mean": -0.16985504642452834,
+    "lo": -0.23986080912690294,
+    "hi": -0.09083747369840678,
+    "p": 0.0001
+   },
+   "World model (calibrated) - Selective detector": {
+    "mean": -0.07346645699730459,
+    "lo": -0.11820125199058455,
+    "hi": -0.033870075613163235,
+    "p": 0.0001
+   },
+   "World model (calibrated) - Always skip": {
+    "mean": -0.11739682532830188,
+    "lo": -0.18719476685888284,
+    "hi": -0.05284027421724548,
+    "p": 0.0008
+   },
+   "World model (uncalibrated) - Detect-and-pick": {
+    "mean": -0.17613102726720575,
+    "lo": -0.24530652820633142,
+    "hi": -0.09688102518457956,
+    "p": 0.0001
+   },
+   "World model (uncalibrated) - Selective detector": {
+    "mean": -0.07974243783998203,
+    "lo": -0.12460089068545499,
+    "hi": -0.038460658165593326,
+    "p": 0.0002
+   },
+   "World model (calibrated) - GBM, two-step look-ahead (calibrated)": {
+    "mean": 0.017753668792722374,
+    "lo": -0.011667238510934805,
+    "hi": 0.04766651773992754,
+    "p": 0.2468
+   },
+   "World model (calibrated) - GBM, no look-ahead (calibrated)": {
+    "mean": 0.017753668792722374,
+    "lo": -0.011122194174681833,
+    "hi": 0.048611651891440864,
+    "p": 0.2354
+   },
+   "World model (calibrated) - World model, no look-ahead (calibrated)": {
+    "mean": 0.006265798150044925,
+    "lo": 0.0020194743297641256,
+    "hi": 0.011886255070136945,
+    "p": 0.0001
+   },
+   "World model + counterfactual data (calibrated) - World model (calibrated)": {
+    "mean": -0.03176025756702606,
+    "lo": -0.058622143511008244,
+    "hi": -0.005976836614977314,
+    "p": 0.0146
+   },
+   "GBM, two-step look-ahead (calibrated) - Selective detector": {
+    "mean": -0.09122012579002696,
+    "lo": -0.1458227504700008,
+    "hi": -0.042452003622499575,
+    "p": 0.0001
+   }
+  },
+  "policies": {
+   "World model (uncalibrated)": {
+    "regret_ci": {
+     "mean": 0.2764017670230907,
+     "lo": 0.232817458200377,
+     "hi": 0.32371319714557684,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.5799139983564352,
+    "skip": 0.477088948787062,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2851347709299191,
+     0.2658104222994609,
+     0.2782601078398922
+    ]
+   },
+   "World model (calibrated)": {
+    "regret_ci": {
+     "mean": 0.2826777478657682,
+     "lo": 0.23989203063551356,
+     "hi": 0.3296672717024327,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.5724849079416713,
+    "skip": 0.5193171608265947,
+    "repos": 0.016172506738544475,
+    "per_seed_regret": [
+     0.29154896680026954,
+     0.27234501350566037,
+     0.2841392632913746
+    ]
+   },
+   "World model, no look-ahead (calibrated)": {
+    "regret_ci": {
+     "mean": 0.27641194971572325,
+     "lo": 0.23197184697114856,
+     "hi": 0.32342221444699226,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.5940191405239627,
+    "skip": 0.5238095238095238,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2869438455091644,
+     0.2672488769261455,
+     0.2750431267118598
+    ]
+   },
+   "World model + counterfactual data (calibrated)": {
+    "regret_ci": {
+     "mean": 0.2509174902987421,
+     "lo": 0.21201027469793454,
+     "hi": 0.29395355396253586,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.6902923976608187,
+    "skip": 0.6666666666666666,
+    "repos": 0.01707097933513028,
+    "per_seed_regret": [
+     0.23555435761778976,
+     0.2652776280808625,
+     0.2519204851975741
+    ]
+   },
+   "No action input (calibrated)": {
+    "regret_ci": {
+     "mean": 0.33396630729694515,
+     "lo": 0.2803556735126846,
+     "hi": 0.3904689863558721,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.45810791089428865,
+    "skip": 0.4851752021563342,
+    "repos": 0.11410601976639712,
+    "per_seed_regret": [
+     0.3227726864285715,
+     0.3036482480169811,
+     0.37547798744528305
+    ]
+   },
+   "GBM, two-step look-ahead (calibrated)": {
+    "regret_ci": {
+     "mean": 0.2649240790730458,
+     "lo": 0.22892257663728954,
+     "hi": 0.3007879656883045,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.6492537313432836,
+    "skip": 0.6388140161725068,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2649240790730458
+    ]
+   },
+   "GBM, no look-ahead (calibrated)": {
+    "regret_ci": {
+     "mean": 0.2649240790730458,
+     "lo": 0.2283989186146779,
+     "hi": 0.30173759964830826,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.6492537313432836,
+    "skip": 0.6388140161725068,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2649240790730458
+    ]
+   },
+   "Selective detector": {
+    "regret_ci": {
+     "mean": 0.35614420486307274,
+     "lo": 0.31505067782715995,
+     "hi": 0.4029476794483304,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.6,
+    "skip": 0.7304582210242587,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.35614420486307274
+    ]
+   },
+   "Detect-and-pick": {
+    "regret_ci": {
+     "mean": 0.45253279429029647,
+     "lo": 0.38398012466052606,
+     "hi": 0.5168180875897447,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.49326145552560646,
+    "skip": 0.0,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.45253279429029647
+    ]
+   },
+   "Always skip": {
+    "regret_ci": {
+     "mean": 0.4000745731940701,
+     "lo": 0.3434038120748455,
+     "hi": 0.4583657139149283,
+     "p": 0.0001
+    },
+    "best_action_rate": NaN,
+    "skip": 1.0,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.4000745731940701
+    ]
+   }
+  }
+ },
+ "picks_only": {
+  "meta": {
+   "ties": 3,
+   "oracle_skip": 0.555256064690027,
+   "oracle_skip_all": 0.5696510684338653,
+   "n_test": 371
+  },
+  "diffs": {
+   "World model (calibrated) - Detect-and-pick": {
+    "mean": -0.1761208445745732,
+    "lo": -0.2465374815642001,
+    "hi": -0.0957639579450668,
+    "p": 0.0001
+   },
+   "World model (calibrated) - Selective detector": {
+    "mean": -0.07973225514734951,
+    "lo": -0.12568534363234515,
+    "hi": -0.039486010476737964,
+    "p": 0.0001
+   },
+   "World model (calibrated) - Always skip": {
+    "mean": -0.12366262347834682,
+    "lo": -0.1925909365312372,
+    "hi": -0.05853352361005963,
+    "p": 0.0002
+   },
+   "World model (uncalibrated) - Detect-and-pick": {
+    "mean": -0.1829085055488769,
+    "lo": -0.25151216683399785,
+    "hi": -0.10666370108838057,
+    "p": 0.0001
+   },
+   "World model (uncalibrated) - Selective detector": {
+    "mean": -0.08651991612165319,
+    "lo": -0.13119631634129555,
+    "hi": -0.04545232896688822,
+    "p": 0.0001
+   },
+   "World model (calibrated) - GBM, two-step look-ahead (calibrated)": {
+    "mean": 0.011487870642677448,
+    "lo": -0.015587619319585697,
+    "hi": 0.03948771254668205,
+    "p": 0.4212
+   },
+   "World model (calibrated) - GBM, no look-ahead (calibrated)": {
+    "mean": 0.011487870642677448,
+    "lo": -0.015901170289561832,
+    "hi": 0.03972903235112632,
+    "p": 0.4386
+   },
+   "World model (calibrated) - World model, no look-ahead (calibrated)": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p": 1.0
+   },
+   "World model + counterfactual data (calibrated) - World model (calibrated)": {
+    "mean": -0.027806828383198565,
+    "lo": -0.052265060768329194,
+    "hi": -0.004922286456326987,
+    "p": 0.0178
+   },
+   "GBM, two-step look-ahead (calibrated) - Selective detector": {
+    "mean": -0.09122012579002696,
+    "lo": -0.14504398361513982,
+    "hi": -0.042450155826077265,
+    "p": 0.0002
+   }
+  },
+  "policies": {
+   "World model (uncalibrated)": {
+    "regret_ci": {
+     "mean": 0.2696242887414196,
+     "lo": 0.2275783459464868,
+     "hi": 0.31512996337071053,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.6546422333282852,
+    "skip": 0.5292003593890385,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2648023360849056,
+     0.2658104222994609,
+     0.2782601078398922
+    ]
+   },
+   "World model (calibrated)": {
+    "regret_ci": {
+     "mean": 0.27641194971572325,
+     "lo": 0.23204975556179322,
+     "hi": 0.32368092069819254,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.639805638694897,
+    "skip": 0.5238095238095238,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2869438455091644,
+     0.2672488769261455,
+     0.2750431267118598
+    ]
+   },
+   "World model, no look-ahead (calibrated)": {
+    "regret_ci": {
+     "mean": 0.27641194971572325,
+     "lo": 0.23316690608139645,
+     "hi": 0.3234952526734958,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.639805638694897,
+    "skip": 0.5238095238095238,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2869438455091644,
+     0.2672488769261455,
+     0.2750431267118598
+    ]
+   },
+   "World model + counterfactual data (calibrated)": {
+    "regret_ci": {
+     "mean": 0.24860512133252466,
+     "lo": 0.20966328767364453,
+     "hi": 0.2909987804030275,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.7289711505039973,
+    "skip": 0.6549865229110511,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.23582210245202156,
+     0.2652776280808625,
+     0.24471563346469002
+    ]
+   },
+   "No action input (calibrated)": {
+    "regret_ci": {
+     "mean": 0.28873030851581316,
+     "lo": 0.2435252114315314,
+     "hi": 0.3369520322767234,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.6548803496863572,
+    "skip": 0.4393530997304582,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2835179694781671,
+     0.2974824798398921,
+     0.28519047622938004
+    ]
+   },
+   "GBM, two-step look-ahead (calibrated)": {
+    "regret_ci": {
+     "mean": 0.2649240790730458,
+     "lo": 0.22837175070892307,
+     "hi": 0.3006541900955322,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.7089552238805971,
+    "skip": 0.6388140161725068,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2649240790730458
+    ]
+   },
+   "GBM, no look-ahead (calibrated)": {
+    "regret_ci": {
+     "mean": 0.2649240790730458,
+     "lo": 0.22994879787058456,
+     "hi": 0.3011868980565364,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.7089552238805971,
+    "skip": 0.6388140161725068,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.2649240790730458
+    ]
+   },
+   "Selective detector": {
+    "regret_ci": {
+     "mean": 0.35614420486307274,
+     "lo": 0.3149007447411689,
+     "hi": 0.4018984415531627,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.67,
+    "skip": 0.7304582210242587,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.35614420486307274
+    ]
+   },
+   "Detect-and-pick": {
+    "regret_ci": {
+     "mean": 0.45253279429029647,
+     "lo": 0.3847580848725097,
+     "hi": 0.5166372761101037,
+     "p": 0.0001
+    },
+    "best_action_rate": 0.5929919137466307,
+    "skip": 0.0,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.45253279429029647
+    ]
+   },
+   "Always skip": {
+    "regret_ci": {
+     "mean": 0.4000745731940701,
+     "lo": 0.34139799887149014,
+     "hi": 0.45846848997876155,
+     "p": 0.0001
+    },
+    "best_action_rate": NaN,
+    "skip": 1.0,
+    "repos": 0.0,
+    "per_seed_regret": [
+     0.4000745731940701
+    ]
+   }
+  }
+ },
+ "contact_defs": {
+  "0.025/1": {
+   "World model (uncalibrated)": 0.2822458820302785,
+   "World model (calibrated)": 0.2833556454425876,
+   "World model, no look-ahead (calibrated)": 0.2788867924857143,
+   "World model + counterfactual data (calibrated)": 0.2464291704451932,
+   "No action input (calibrated)": 0.33756424081266845,
+   "GBM, two-step look-ahead (calibrated)": 0.2602111410703504,
+   "GBM, no look-ahead (calibrated)": 0.2602111410703504,
+   "Selective detector": 0.35008355796549867,
+   "Detect-and-pick": 0.4754478886326145
+  },
+  "0.025/2": {
+   "World model (uncalibrated)": 0.28179664573198565,
+   "World model (calibrated)": 0.28290640914429466,
+   "World model, no look-ahead (calibrated)": 0.2784375561874214,
+   "World model + counterfactual data (calibrated)": 0.24597993414690028,
+   "No action input (calibrated)": 0.3366657682160827,
+   "GBM, two-step look-ahead (calibrated)": 0.2602111410703504,
+   "GBM, no look-ahead (calibrated)": 0.2602111410703504,
+   "Selective detector": 0.35008355796549867,
+   "Detect-and-pick": 0.47410017973773577
+  },
+  "0.025/5": {
+   "World model (uncalibrated)": 0.2804116502333333,
+   "World model (calibrated)": 0.283318358838814,
+   "World model, no look-ahead (calibrated)": 0.27817565143450135,
+   "World model + counterfactual data (calibrated)": 0.24841344718373762,
+   "No action input (calibrated)": 0.3355053908665768,
+   "GBM, two-step look-ahead (calibrated)": 0.26084770891401615,
+   "GBM, no look-ahead (calibrated)": 0.26084770891401615,
+   "Selective detector": 0.3513939802566038,
+   "Detect-and-pick": 0.46799820310700807
+  },
+  "0.05/1": {
+   "World model (uncalibrated)": 0.2764017670230907,
+   "World model (calibrated)": 0.2826777478657682,
+   "World model, no look-ahead (calibrated)": 0.27641194971572325,
+   "World model + counterfactual data (calibrated)": 0.2509174902987421,
+   "No action input (calibrated)": 0.33396630729694515,
+   "GBM, two-step look-ahead (calibrated)": 0.2649240790730458,
+   "GBM, no look-ahead (calibrated)": 0.2649240790730458,
+   "Selective detector": 0.35614420486307274,
+   "Detect-and-pick": 0.45253279429029647
+  },
+  "0.05/2": {
+   "World model (uncalibrated)": 0.2764017670230907,
+   "World model (calibrated)": 0.2826777478657682,
+   "World model, no look-ahead (calibrated)": 0.27641194971572325,
+   "World model + counterfactual data (calibrated)": 0.2509174902987421,
+   "No action input (calibrated)": 0.33396630729694515,
+   "GBM, two-step look-ahead (calibrated)": 0.2649240790730458,
+   "GBM, no look-ahead (calibrated)": 0.2649240790730458,
+   "Selective detector": 0.35614420486307274,
+   "Detect-and-pick": 0.45253279429029647
+  },
+  "0.05/5": {
+   "World model (uncalibrated)": 0.2770383348667565,
+   "World model (calibrated)": 0.2835389338585804,
+   "World model, no look-ahead (calibrated)": 0.2772731357085355,
+   "World model + counterfactual data (calibrated)": 0.2522279125898473,
+   "No action input (calibrated)": 0.3334797843948787,
+   "GBM, two-step look-ahead (calibrated)": 0.2655606469167116,
+   "GBM, no look-ahead (calibrated)": 0.2655606469167116,
+   "Selective detector": 0.35745462715417786,
+   "Detect-and-pick": 0.4498000898967655
+  },
+  "0.1/1": {
+   "World model (uncalibrated)": 0.27797813719649594,
+   "World model (calibrated)": 0.286051063232345,
+   "World model, no look-ahead (calibrated)": 0.280234501380593,
+   "World model + counterfactual data (calibrated)": 0.2623770590345912,
+   "No action input (calibrated)": 0.33464420487376456,
+   "GBM, two-step look-ahead (calibrated)": 0.2750359389140162,
+   "GBM, no look-ahead (calibrated)": 0.2750359389140162,
+   "Selective detector": 0.3676037735989219,
+   "Detect-and-pick": 0.4329950584439353
+  },
+  "0.1/2": {
+   "World model (uncalibrated)": 0.27797813719649594,
+   "World model (calibrated)": 0.286051063232345,
+   "World model, no look-ahead (calibrated)": 0.280234501380593,
+   "World model + counterfactual data (calibrated)": 0.2623770590345912,
+   "No action input (calibrated)": 0.33464420487376456,
+   "GBM, two-step look-ahead (calibrated)": 0.2750359389140162,
+   "GBM, no look-ahead (calibrated)": 0.2750359389140162,
+   "Selective detector": 0.3676037735989219,
+   "Detect-and-pick": 0.4329950584439353
+  },
+  "0.1/5": {
+   "World model (uncalibrated)": 0.2783900868910153,
+   "World model (calibrated)": 0.2864630129268643,
+   "World model, no look-ahead (calibrated)": 0.2806464510751123,
+   "World model + counterfactual data (calibrated)": 0.2630136268782569,
+   "No action input (calibrated)": 0.3350561545682839,
+   "GBM, two-step look-ahead (calibrated)": 0.2749986523102426,
+   "GBM, no look-ahead (calibrated)": 0.2749986523102426,
+   "Selective detector": 0.3682403414425876,
+   "Detect-and-pick": 0.4322839173927224
+  }
+ },
+ "weights": {
+  "default": {
+   "World model (uncalibrated)": 0.2764017670230907,
+   "World model (calibrated)": 0.2826777478657682,
+   "World model, no look-ahead (calibrated)": 0.27641194971572325,
+   "World model + counterfactual data (calibrated)": 0.2509174902987421,
+   "No action input (calibrated)": 0.33396630729694515,
+   "GBM, two-step look-ahead (calibrated)": 0.2649240790730458,
+   "GBM, no look-ahead (calibrated)": 0.2649240790730458,
+   "Selective detector": 0.35614420486307274,
+   "Detect-and-pick": 0.45253279429029647,
+   "Always skip": 0.4000745731940701
+  },
+  "wA": {
+   "World model (uncalibrated)": 0.2929411500595687,
+   "World model (calibrated)": 0.28543995210943396,
+   "World model, no look-ahead (calibrated)": 0.28538649299083557,
+   "World model + counterfactual data (calibrated)": 0.27766561848167115,
+   "No action input (calibrated)": 0.35527208742066485,
+   "GBM, two-step look-ahead (calibrated)": 0.2925458221172507,
+   "GBM, no look-ahead (calibrated)": 0.2925458221172507,
+   "Selective detector": 0.37446810419137466,
+   "Detect-and-pick": 0.8231527403819408,
+   "Always skip": 0.37446810419137466
+  },
+  "wB": {
+   "World model (uncalibrated)": 0.2635182689846361,
+   "World model (calibrated)": 0.27530802639209345,
+   "World model, no look-ahead (calibrated)": 0.2663551961931716,
+   "World model + counterfactual data (calibrated)": 0.2687079964424079,
+   "No action input (calibrated)": 0.4633746630440251,
+   "GBM, two-step look-ahead (calibrated)": 0.26145238095849055,
+   "GBM, no look-ahead (calibrated)": 0.26145238095849055,
+   "Selective detector": 0.28280997306037736,
+   "Detect-and-pick": 0.3027448338320755,
+   "Always skip": 0.4605292003369272
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "a": [
+  0.8133271932601929,
+  0.8454030752182007,
+  0.9585757851600647,
+  0.913607120513916,
+  0.8125318288803101
+ ],
+ "b": [
+  -0.29172879457473755,
+  -1.5513862371444702,
+  0.38353511691093445,
+  -0.8528905510902405,
+  -0.7359762191772461
+ ],
+ "heads": [
+  "detach",
+  "success",
+  "contact",
+  "damage",
+  "visible_after"
+ ],
+ "fitted_on": "validation trees",
+ "method": "per-head Platt scaling on logit of the (ensemble-mean) probability"
+}
